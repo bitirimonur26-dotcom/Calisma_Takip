@@ -1,0 +1,59 @@
+{
+  "appName": "Bakımevi Vardiya",
+  "defaultSheetUrl": "https://docs.google.com/spreadsheets/d/1qJoUQurM7AY_d777f3SRsMQMf0TaOsnSHXmLMB9Ry2o/edit?gid=1531792429#gid=1531792429",
+  "syncIntervals": [
+    { "id": "30m", "label": "30 dk", "minutes": 30 },
+    { "id": "1h", "label": "1 saat", "minutes": 60 },
+    { "id": "18:00", "label": "Her gün 18:00", "dailyHour": 18, "dailyMinute": 0 }
+  ],
+  "themes": [
+    {
+      "id": "doga",
+      "name": "Bakımevi Doğa",
+      "isDark": false,
+      "bg": "#F4F7F5",
+      "card": "#FFFFFF",
+      "soft": "#EEF3F0",
+      "border": "#D8E3DD",
+      "text": "#0F172A",
+      "muted": "#52635B",
+      "accent": "#059669"
+    },
+    {
+      "id": "gece",
+      "name": "Gece Nöbeti",
+      "isDark": true,
+      "bg": "#0B1120",
+      "card": "#131C31",
+      "soft": "#1C2842",
+      "border": "#29395B",
+      "text": "#F1F5F9",
+      "muted": "#94A3B8",
+      "accent": "#6366F1"
+    },
+    {
+      "id": "cam",
+      "name": "Okyanus Cam",
+      "isDark": true,
+      "bg": "#062129",
+      "card": "#0F3A45",
+      "soft": "#145260",
+      "border": "#2DD4BF",
+      "text": "#ECFEFF",
+      "muted": "#99D5D9",
+      "accent": "#14B8A6"
+    },
+    {
+      "id": "defter",
+      "name": "Sıcak Defter",
+      "isDark": false,
+      "bg": "#F6F1E7",
+      "card": "#FFFDF9",
+      "soft": "#EFE7D8",
+      "border": "#DFD3BE",
+      "text": "#2D241B",
+      "muted": "#746453",
+      "accent": "#D95D39"
+    }
+  ]
+}
